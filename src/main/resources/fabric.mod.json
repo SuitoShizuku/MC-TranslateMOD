@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "mctranslatemod",
+	"version": "${version}",
+	"name": "MC Translate MOD",
+	"description": "Translate books in Minecraft using a custom Google Apps Script translation API URL configured via ModMenu.",
+	"authors": [
+		"MC-TranslateMOD"
+	],
+	"license": "MIT",
+	"icon": "assets/mctranslatemod/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.mctranslatemod.McTranslateModClient"
+		],
+		"modmenu": [
+			"com.mctranslatemod.config.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"mctranslatemod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": ">=21.0.0"
+	}
+}
