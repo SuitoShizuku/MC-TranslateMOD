@@ -1,3 +1,5 @@
+AI(Gemini)使ってます
+
 # MC-TranslateMOD
 
 Minecraft Java Edition (現行最新版 `26.3`) 向けの Fabric クライアント翻訳MODです。
